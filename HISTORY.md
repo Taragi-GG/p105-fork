@@ -18,9 +18,9 @@
   - @calyakinegor-eng: `ea0f7ed`
 
 - [x] Естественный конфликт разрешён:
-  `abf92fe8d984e350c5b749621331fe50796fbf34`.
-  Объединены две версии release-notes.md при восстановлении stash.
-  Дополнительно разрешён конфликт HISTORY.md при объединении изменений PR #25 и PR #26.
+  `7de7cbe84d1c636ef8a72e441e48662c175686e6`.
+  Объединены две версии HISTORY.md.
+  https://github.com/Taragi-GG/p105-fork/pull/25
 
 - [ ] Внутренняя несогласованность:
   обнаружено дублирование пятой серии после `eea23d2`.
@@ -42,8 +42,9 @@
 
 - [ ] Cherry-pick / backport: не подтверждён.
 
-- [ ] Тег v0.4 и release notes:
-  release-notes.md подготовлен, Git-тег пока не создан.
+- [x] Тег v0.4 и release notes:
+  https://github.com/Taragi-GG/p105-fork/tree/v0.4
+  https://github.com/Taragi-GG/p105-fork/blob/main/release-notes.md
 
 - [x] TBD: короткоживущая ветка fix/airlock-power,
   коммит `a10e543`, быстрое объединение с main.
