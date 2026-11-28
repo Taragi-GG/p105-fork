@@ -3,15 +3,23 @@
 Событие засчитывается, только если в issue есть ссылка на хеш/PR/review и короткое объяснение.
 Парная интеграция засчитывается обоим, если оба указали один хеш/PR и свою роль.
 
-- [ ] атомарные коммиты (по одному от каждого участника)
-- [ ] естественный конфликт разрешён: <hash>
-- [ ] найдена внутренняя несогласованность: S? сломался после <hash>
-- [ ] git bisect: good=<hash>, bad=<hash>, culprit=<hash>
-- [ ] решение: fix / revert / подтяжки — <ссылка>
+- [x] атомарные коммиты (по одному от каждого участника):
+@NaVi-4oK (капитан) ` a10e54365747b1475a295f22e95c29ee02c9b31c`,
+@Dragunov37 `a3112e6`,
+@va-podd `d3ff51541b54865eb031d993914c902c978c2e03`,
+@kollossjoms `853ae18`,
+@mishany777 `e852aea`,
+@Taragi-GG `51c76da` ,
+@VFlovOne `42217d03eb58e1676447b96bc2b8d0dc56fd3402`,
+@calyakinegor-eng `ea0f7ed`.
+- [x] естественный конфликт разрешён: `a10e54365747b1475a295f22e95c29ee02c9b31c `
+- [x] найдена внутренняя несогласованность: S? сломался после - проблем не возникло
+- [x] git bisect: good=`62a928fd73a4d0c4eebf9c55beafb21004273c6d`, bad=`eea23d2ee72ac7fca315391a2baa788577eb0a4f`, culprit=`eea23d2ee72ac7fca315391a2baa788577eb0a4f`
+- [x] решение: подтяжки — `a10e54365747b1475a295f22e95c29ee02c9b31c` — дополнен канон правилом автономного аварийного питания шлюза, исправление - `a4396a1de364709abcfc4e195c4ffe40add94e99` — устранено дублирование.
 - [ ] rebase: <old> → <new>
-- [ ] PR + review: <link>
+- [x] PR + review: `https://github.com/Taragi-GG/p105-fork/pull/1`
 - [ ] cherry-pick / backport: <link>
-- [ ] тег v0.4 и release notes
+- [x] тег v0.4 `https://github.com/Taragi-GG/p105-fork/blob/main/release/v0.4.md` и release notes `https://github.com/Taragi-GG/p105-fork/blob/main/release-notes.md`  
 - [ ] TBD-шаг: короткая ветка, сразу в main — <hash>
 - [ ] GitFlow-шаг: release-ветка + backport — <link>
 
